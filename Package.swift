@@ -19,7 +19,7 @@ import PackageDescription
 
 let package = Package(
   name: "GoogleDataTransport",
-  platforms: [.iOS(.v12), .macOS(.v10_15), .tvOS(.v13), .watchOS(.v7)],
+  platforms: [.iOS(.v12), .macOS(.v10_15), .tvOS(.v13), .watchOS(.v9)],
   products: [
     .library(
       name: "GoogleDataTransport",
@@ -28,12 +28,12 @@ let package = Package(
   ],
   dependencies: [
     .package(
-      url: "https://github.com/firebase/nanopb.git",
-      "2.30910.0" ..< "2.30911.0"
+      url: "https://github.com/importRyan/nanopb.git",
+      revision: "20639538b6e31f688a8cd9d18dd2d06a736cf1f0"
     ),
     .package(
-      url: "https://github.com/google/promises.git",
-      "2.4.0" ..< "3.0.0"
+      url: "https://github.com/importRyan/promises.git",
+      revision: "e12b58eb27bf90b221a43ff399c8fd55ff191408"
     ),
   ],
   // TODO: Restructure directory structure to simplify the excludes here.
