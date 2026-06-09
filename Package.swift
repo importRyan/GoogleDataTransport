@@ -29,11 +29,11 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/importRyan/nanopb.git",
-      revision: "20639538b6e31f688a8cd9d18dd2d06a736cf1f0"
+      revision: "472eb01ad9e4108332bba93582e1871ebdda6308"
     ),
     .package(
       url: "https://github.com/importRyan/promises.git",
-      revision: "e12b58eb27bf90b221a43ff399c8fd55ff191408"
+      revision: "e29746168701bb83d9fa29d43daf11649da94a44"
     ),
   ],
   // TODO: Restructure directory structure to simplify the excludes here.
